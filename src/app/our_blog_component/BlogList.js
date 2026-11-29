@@ -500,4 +500,13 @@ export const BlogList = [
         title: "A Diwali Getaway in Goa: Beyond the Usual",
         param: "a-diwali-getaway-in-goa-beyond-the-usual"
     },
+    {
+        id: 51,
+        img: img12,
+        alt: "7 Ways to Make Your December Holiday in Goa More Memorable",
+        date: '2026-11-29', // YYYY-MM-dd
+        admin: 'Yacht Club',
+        title: "7 Ways to Make Your December Holiday in Goa More Memorable",
+        param: "7-ways-to-make-your-december-holiday-in-goa-more-memorable"
+    },
 ]

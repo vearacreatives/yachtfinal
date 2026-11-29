@@ -11300,7 +11300,7 @@ export const BlogDetail = [
     param: "what-is-a-catamaran-how-it-differs-from-a-traditional-yacht",
     meta_title: "Catamaran vs Yacht: What's the Difference?",
     meta_description: "What is a catamaran and how is it different from a traditional yacht? Compare stability, deck space, performance and cost before booking in Goa.",
-    date: '2026-04-25',
+    date: '2026-05-05',
     admin_name: 'Yacht Club',
     blog_info:
       <>
@@ -11469,7 +11469,7 @@ export const BlogDetail = [
     param: "a-new-year-holiday-in-goa-beyond-the-usual-tourist-attractions",
     meta_title: "New Year in Goa: Experiences Beyond the Usual Spots",
     meta_description: "Planning a New Year holiday in Goa? Go beyond the usual parties with creative workshops, local culture, yacht rides and tips on what to book early.",
-    date: '2026-04-25',
+    date: '2026-05-25',
     admin_name: 'Yacht Club',
     blog_info:
       <>
@@ -11612,7 +11612,7 @@ export const BlogDetail = [
     param: "a-diwali-getaway-in-goa-beyond-the-usual",
     meta_title: "Diwali in Goa: A Getaway Beyond the Usual",
     meta_description: "Planning a Diwali trip to Goa? Discover Narakasura traditions, hidden neighbourhoods, Goan food and private yacht outings, plus festive travel tips.",
-    date: '2026-04-25',
+    date: '2026-06-05',
     admin_name: 'Yacht Club',
     blog_info:
       <>
@@ -11770,6 +11770,204 @@ export const BlogDetail = [
       { id: 3, tag_name: 'Private Yacht Goa' },
       { id: 4, tag_name: 'Yacht Ride Goa' },
       { id: 5, tag_name: 'Yacht Party Goa' },
+      { id: 6, tag_name: 'Goa Yacht Rental' },
+      { id: 7, tag_name: 'Yacht Club' }
+    ]
+  },
+  {
+    id: 51,
+    img: '/blogDetail/host-a-yacht-party-at-yacht-club-goa.png',
+    alt: "7 Ways to Make Your December Holiday in Goa More Memorable",
+    name: "7 Ways to Make Your December Holiday in Goa More Memorable",
+    param: "7-ways-to-make-your-december-holiday-in-goa-more-memorable",
+    meta_title: "December in Goa: 7 Ways to Make Your Holiday Memorable",
+    meta_description: "Planning a December trip to Goa? Explore Christmas celebrations, festive markets, Goan food, heritage sites, beaches and private yacht outings.",
+    date: '2026-11-29',
+    admin_name: 'Yacht Club',
+    blog_info:
+      <>
+        <h3> 7 Ways to Make Your December Holiday in Goa More Memorable </h3>
+
+        <p>
+          December is when Goa feels a little different. The streets are decorated, Christmas lights brighten up neighbourhoods, restaurants get busier and there is a festive mood almost everywhere you go. Add pleasant weather, beautiful beaches and plenty of things to explore, and you have a pretty good reason to plan a holiday here.
+        </p>
+
+        <p>
+          But if you think a December holiday in Goa is only about beaches and parties, you're missing out on quite a bit. There are Christmas celebrations to experience, local food to try, colourful markets to explore and places that are worth visiting. You could spend an afternoon walking through old neighbourhoods, enjoy a festive evening with friends or take a break from the usual tourist routine with a yacht outing.
+        </p>
+
+        <p>
+          If you're planning a December trip to Goa, here are seven ways to make your holiday more memorable.
+        </p>
+
+        <h3> 1. Experience Christmas in Goa. You have to! </h3>
+
+        <p>
+          Christmas is one of the most enjoyable times to visit Goa. The festive spirit can be seen in homes, churches, restaurants and streets across the state.
+        </p>
+
+        <p>
+          If you enjoy exploring old churches, start with the Basilica of Bom Jesus and Se Cathedral in Old Goa. Both are well-known heritage churches and are particularly worth visiting during the festive season.
+        </p>
+
+        <p>
+          Another place to visit is the Church of Our Lady of the Immaculate Conception in Panjim. Its famous white façade and steps make it one of the most recognisable landmarks in the city. The surrounding area also gets a festive touch during Christmas.
+        </p>
+
+        <p>
+          You can also explore smaller neighbourhoods where families decorate their homes with Christmas stars, lights and traditional cribs. If you're interested in local celebrations, December 3 is the annual Feast of St. Francis Xavier in Old Goa, which attracts visitors and devotees from different parts of the country. Take your time, enjoy the decorations and experience the celebrations. You don't need to visit every church in Goa to enjoy Christmas here!
+        </p>
+
+        <h3> 2. Explore Goa's Christmas Markets and Festive Streets </h3>
+
+        <p>
+          December is a great time to explore Goa's local markets. You will find everything from Christmas decorations and handmade items to clothing, accessories and local food.
+        </p>
+
+        <p>
+          Here are a few places worth adding to your list:
+        </p>
+
+        <ul>
+          <li><strong>Panjim Church Square:</strong> The area around the Our Lady of the Immaculate Conception Church is worth exploring for its festive atmosphere and nearby shops.</li>
+          <li><strong>Mapusa Friday Market:</strong> A lively local market where you can find spices, fresh produce, Goan sausages, souvenirs and everyday local products.</li>
+          <li><strong>Anjuna Flea Market:</strong> A popular shopping spot known for clothing, jewellery, accessories and handmade items. It generally operates on Wednesdays during the tourist season.</li>
+          <li><strong>Arpora Saturday Night Market:</strong> A popular evening market with shopping stalls, food counters and entertainment, subject to seasonal operations.</li>
+        </ul>
+
+        <p>
+          You don't necessarily need a shopping list. Sometimes, walking around, looking at the decorations and discovering little shops is enjoyable enough. Just remember to leave some space in your suitcase. Those souvenirs have a way of multiplying!
+        </p>
+
+        <h3> 3. Try Goa's Local Food and Christmas Specialities </h3>
+
+        <p>
+          A Goa holiday is never complete without good food. And December gives you even more reasons to explore the local food scene. Goan cuisine has a wonderful mix of flavours influenced by local traditions and Portuguese heritage. From seafood and traditional curries to freshly baked breads and festive sweets, there is plenty to try.
+        </p>
+
+        <p>
+          If you want to explore traditional Goan food, look out for dishes such as:
+        </p>
+
+        <ul>
+          <li><strong>Fish Curry Rice:</strong> A local favourite made with fish cooked in a coconut-based curry, usually served with rice.</li>
+          <li><strong>Chicken Cafreal:</strong> A flavourful chicken preparation made with coriander, green chillies and spices.</li>
+          <li><strong>Pork Sorpotel:</strong> A traditional festive dish often enjoyed during Christmas celebrations.</li>
+          <li><strong>Bebinca:</strong> A rich, layered Goan dessert made with coconut milk, eggs, sugar and ghee.</li>
+          <li><strong>Dodol and Kulkuls:</strong> Traditional sweets commonly prepared during the Christmas season.</li>
+        </ul>
+
+        <p>
+          For an actual food trail, you could visit Ritz Classic in Panjim for a Goan fish thali or explore traditional Goan dishes at Mum's Kitchen in Miramar. And if you have a sweet tooth, don't leave Goa without trying a slice of bebinca.
+        </p>
+
+        <p>
+          <strong>Our suggestion?</strong> Don't spend your entire holiday eating the same food you have back home. Be a little adventurous with your menu!
+        </p>
+
+        <h3> 4. Spend Time Exploring Goa Beyond the Beaches </h3>
+
+        <p>
+          Goa has plenty to offer beyond its popular beaches. December's pleasant weather makes it a good time to explore some of the state's heritage sites, local neighbourhoods and scenic locations.
+        </p>
+
+        <p>
+          Here are three places worth visiting:
+        </p>
+
+        <ul>
+          <li><strong>Fontainhas, Panjim:</strong> Known for its colourful Portuguese-style houses, narrow streets and old-world charm, Fontainhas is a lovely place for a relaxed walk. You will also find quaint cafés and interesting architecture along the way.</li>
+          <li><strong>Fort Aguada, Candolim:</strong> Built in the 17th century, this historic fort offers beautiful views of the Arabian Sea. It's a good place to spend some time exploring Goa's history and enjoying the surroundings.</li>
+          <li><strong>Reis Magos Fort:</strong> Located across the Mandovi River from Panjim, this restored fort offers lovely river views and an interesting look at Goa's past.</li>
+        </ul>
+
+        <p>
+          You could easily spend a few hours exploring these places without having to rush from one attraction to another. And if you enjoy photography, keep your camera handy. Fontainhas, in particular, has plenty of colourful corners worth capturing.
+        </p>
+
+        <h3> 5. Add a Yacht Experience to Your December Holiday </h3>
+
+        <p>
+          If you want to do something different during your December trip, consider spending a few hours on a <span className={styles.orange}>private yacht</span>. Goa is known for its coastline and waterways, but experiencing them from the water offers a completely different perspective.
+        </p>
+
+        <p>
+          Imagine cruising along the Mandovi River, enjoying the open views, listening to music and spending time with your favourite people. You could take photographs, enjoy the surroundings or simply relax while the yacht takes you away from the usual holiday routine.
+        </p>
+
+        <p>
+          For example, Yacht Club Goa offers different options for private outings and celebrations. You could consider:
+        </p>
+
+        <ul>
+          <li><strong>A smaller private yacht outing:</strong> Ideal for a relaxed experience with a small group.</li>
+          <li><strong>A luxury motor yacht:</strong> A good option for enjoying a private cruise with friends.</li>
+          <li><strong>A party catamaran:</strong> Suitable for larger groups looking for a celebration on the water.</li>
+        </ul>
+
+        <p>
+          The fleet includes options such as the Super Luxury Yacht for up to 25 guests and a Party Catamaran designed for larger gatherings. A yacht outing can also be a lovely addition to a birthday, reunion or celebration during your December holiday.
+        </p>
+
+        <p>
+          If you're planning one, enquire about availability in advance. December is a busy time in Goa, and leaving bookings until the last minute isn't always the best idea.
+        </p>
+
+        <h3> 6. Enjoy Goa's Beautiful Beaches Without Rushing </h3>
+
+        <p>
+          December is a lovely time to enjoy Goa's beaches. The weather is generally pleasant, making it easier to spend time outdoors and explore different coastal areas. Instead of visiting just one beach, consider exploring a few different locations.
+        </p>
+
+        <ul>
+          <li><strong>Calangute Beach:</strong> One of Goa's most popular beaches, known for its lively atmosphere, restaurants and water activities.</li>
+          <li><strong>Candolim Beach:</strong> A good option if you want to enjoy the beach and explore the nearby cafés and restaurants.</li>
+          <li><strong>Vagator Beach:</strong> Known for its scenic coastline and dramatic red cliffs. The views around the Chapora Fort area are also worth exploring.</li>
+          <li><strong>Anjuna Beach:</strong> Popular for its rocky coastline, laid-back atmosphere and nearby flea market.</li>
+        </ul>
+
+        <p>
+          You could start your morning with a beach walk, enjoy breakfast at a nearby café or spend a relaxed afternoon watching the waves.
+        </p>
+
+        <p>
+          <strong>One small suggestion:</strong> don't plan every hour of your beach day. Leave some time to sit back, enjoy the surroundings and do absolutely nothing. Your holiday schedule will survive.
+        </p>
+
+        <h3> 7. Make Time for Live Music and Festive Celebrations </h3>
+
+        <p>
+          December brings plenty of opportunities to enjoy music and celebrations in Goa. From Christmas gatherings and live music evenings to special dinners and New Year parties, there is usually something happening across the state.
+        </p>
+
+        <p>
+          If you're looking for a cultural experience, keep an eye on the Serendipity Arts Festival in Panjim, which brings together art, music, performances, food and creative activities. Check the official programme for the dates and events during your visit.
+        </p>
+
+        <p>
+          For something different, look out for Christmas dinners, themed evenings and music performances at hotels and resorts. If you're travelling with friends, you could plan one evening around live music and another around a festive dinner. Just remember to check event timings and make reservations where required. Popular places can get busy during this time of the year. The trick is to enjoy the celebrations without turning your entire holiday into a race between events!
+        </p>
+
+        <h3> Make Your December Holiday More Special with Yacht Club Goa </h3>
+
+        <p>
+          December in Goa is full of things to see and experience. But if you want to add something a little different to your holiday, spending time on the water is worth considering.
+        </p>
+
+        <p>
+          Yacht Club Goa offers <span className={styles.orange}>private yacht and boat experiences</span> for visitors looking to explore Goa differently. Its fleet includes different options for smaller groups as well as larger celebrations. Whether you want to plan a special outing with friends, celebrate an occasion or simply enjoy a few hours away from the usual tourist activities, a yacht experience can add another memorable moment to your trip.
+        </p>
+
+        <p>
+          So, while you're making your December holiday plans, leave some room for an experience that goes beyond the usual sightseeing itinerary. Planning a December trip to Goa? Explore the available <span className={styles.orange}>yacht experiences</span> at Yacht Club Goa and make your holiday a little more special.
+        </p>
+      </>,
+    tag1: [
+      { id: 1, tag_name: 'December in Goa' },
+      { id: 2, tag_name: 'Christmas in Goa' },
+      { id: 3, tag_name: 'Things to Do in Goa' },
+      { id: 4, tag_name: 'Private Yacht Goa' },
+      { id: 5, tag_name: 'Yacht Ride Goa' },
       { id: 6, tag_name: 'Goa Yacht Rental' },
       { id: 7, tag_name: 'Yacht Club' }
     ]
