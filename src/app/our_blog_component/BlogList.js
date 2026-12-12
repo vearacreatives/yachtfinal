@@ -508,13 +508,4 @@ export const BlogList = [
         title: "7 Ways to Make Your December Holiday in Goa More Memorable",
         param: "7-ways-to-make-your-december-holiday-in-goa-more-memorable"
     },
-    {
-        id: 52,
-        img: img35,
-        alt: "6 Reasons to Add a Yacht Experience to Your Goa Bucket List",
-        date: '2026-12-12', // YYYY-MM-dd
-        admin: 'Yacht Club',
-        title: "6 Reasons to Add a Yacht Experience to Your Goa Bucket List",
-        param: "6-reasons-to-add-a-yacht-experience-to-your-goa-bucket-list"
-    },
 ]
