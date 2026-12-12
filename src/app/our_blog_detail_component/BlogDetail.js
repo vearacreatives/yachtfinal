@@ -10017,7 +10017,7 @@ export const BlogDetail = [
     param: "things-to-do-on-a-yacht-in-goa-10-fun-ideas-for-your-trip",
     meta_title: "Things to Do on a Yacht in Goa: 10 Fun Ideas",
     meta_description: "Planning a yacht trip in Goa? From sunset views and onboard picnics to proposals and celebrations, here are 10 fun things to do on a yacht in Goa.",
-    date: '2026-02-29', // YYYY-MM-dd
+    date: '2026-02-28', // YYYY-MM-dd
     admin_name: 'Yacht Club',
     blog_info:
       <>

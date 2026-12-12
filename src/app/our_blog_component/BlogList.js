@@ -413,7 +413,7 @@ export const BlogList = [
         id: 41,
         img: img3,
         alt: "Things to Do on a Yacht in Goa: 10 Fun Ideas for Your Trip",
-        date: '2026-02-29', // YYYY-MM-dd
+        date: '2026-02-28', // YYYY-MM-dd
         admin: 'Yacht Club',
         title: "Things to Do on a Yacht in Goa: 10 Fun Ideas for Your Trip",
         param: "things-to-do-on-a-yacht-in-goa-10-fun-ideas-for-your-trip"
