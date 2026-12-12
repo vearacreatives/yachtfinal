@@ -11974,7 +11974,7 @@ export const BlogDetail = [
   },
   {
     id: 52,
-    img: img35,
+    img: '/blogDetail/yacht-101-what-not-to-do-on-your-first-yacht-ride-in-goa.png',
     alt: "6 Reasons to Add a Yacht Experience to Your Goa Bucket List",
     name: "6 Reasons to Add a Yacht Experience to Your Goa Bucket List",
     param: "6-reasons-to-add-a-yacht-experience-to-your-goa-bucket-list",
