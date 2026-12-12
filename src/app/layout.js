@@ -31,7 +31,12 @@ export const metadata = {
   robots: { index: true, follow: true },
   title: "Hire Luxury Private Yacht in Goa - YCG",
   description: "Turn your Goa vacation into an extraordinary experience with Yacht Club Goa. We offer the finest luxury yachts for rent in Goa, allowing you to explore the pristine coastline in unparalleled style and comfort.",
- };
+  formatDetection: {
+      telephone: false,
+      email: false,
+      address: false,
+    }, 
+};
 
 export default function RootLayout({ children }) {
  

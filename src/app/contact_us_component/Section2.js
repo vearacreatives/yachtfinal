@@ -325,11 +325,11 @@ function Section2() {
                             Chat with us
                     </Link>
 
-                    <Link href='https://api.whatsapp.com/send?phone=919325087968&text=Hello!%20I%20am%20looking%20for%20a%20Yacht.%20Can%20you%20please%20help%20me%3F' 
+                    <a href='https://api.whatsapp.com/send?phone=919325087968&text=Hello!%20I%20am%20looking%20for%20a%20Yacht.%20Can%20you%20please%20help%20me%3F' 
                               target='_blank'
                               className={styles.sec2_get_touch_ans}>
                             +91 9325087968
-                    </Link>
+                    </a>
                     </div>
                   </div>
                   {/* End of WHatsapp */}
@@ -345,7 +345,7 @@ function Section2() {
                         </p>
 
                         <p className={styles.sec2_get_touch_ans}>
-                        +91 9325087968
+                          <a href="tel:+919325087968">+91 9325087968</a>
                         </p>
                     </div>
                   </div>

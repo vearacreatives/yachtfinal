@@ -169,7 +169,7 @@ function Section10() {
                         </p>
 
                         <p className="sec10_contact_num">
-                        +91 9325087968
+                            <a href="tel:+919325087968">+91 9325087968</a>
                         </p>
 
                         <Image src={bg_img} alt="" className="sec10_bg_img"/>
